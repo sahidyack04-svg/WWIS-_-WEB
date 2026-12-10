@@ -5,3 +5,7 @@ image floder/
 desktop.ini
 
 .git
+.claude/
+.agents/
+.httpserver.log
+skills-lock.json
